@@ -81,15 +81,14 @@ const Hero = ({
           </div>
           <div className="hero-figure reveal-from-bottom illustration-element-01" data-reveal-value="20px" data-reveal-delay="800">
             <a
-              data-video="https://player.vimeo.com/video/174002812"
-              href="#"
+              href="https://vimeo.com/710637302"
               aria-controls="video-modal"
               onClick={openModal}
             >
               <Image
                 className="has-shadow"
                 src="/duck.jpg"
-                alt="Hero"
+                alt="Play the Game Gremlin video"
                 width={896}
                 height={504} />
             </a>
